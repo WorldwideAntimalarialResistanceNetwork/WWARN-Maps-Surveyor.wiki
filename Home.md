@@ -1,5 +1,9 @@
 ## Welcome to the WWARN-Maps-Surveyor wiki!
 
+### Prerequisites 
+Maven installed, latest firefox/chrome browser installed
+
+### Build
 To begin using the project clone the repository and work on the sample project.
 
 ```
